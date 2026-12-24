@@ -2,6 +2,19 @@
 
 All notable changes to the ld-find-code-refs program will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org).
 
+## [0.0.7](https://github.com/bucketeer-io/code-refs/compare/v0.0.6...v0.0.7) (2026-12-24)
+
+
+### Build System
+
+* bump Go from 1.26.11 to 1.26.12 ([#28](https://github.com/bucketeer-io/code-refs/issues/28)) ([e472051](https://github.com/bucketeer-io/code-refs/commit/e47205174969b70ae68d98225ed75b00824daacf))
+* **deps:** bump github.com/andybalholm/brotli from 1.2.1 to 1.2.7 ([#26](https://github.com/bucketeer-io/code-refs/issues/26)) ([d6412c9](https://github.com/bucketeer-io/code-refs/commit/d6412c9f1770d74c3487c87723d2761dea6897c5))
+* **deps:** bump github.com/cloudflare/circl from 1.6.1 to 1.6.3 ([#27](https://github.com/bucketeer-io/code-refs/issues/27)) ([dea7cb1](https://github.com/bucketeer-io/code-refs/commit/dea7cb1c4965b7a0bc4850d0f93321b314a925ab))
+* **deps:** bump github.com/go-git/go-git/v5 from 5.16.3 to 5.19.2 ([#30](https://github.com/bucketeer-io/code-refs/issues/30)) ([d697ec5](https://github.com/bucketeer-io/code-refs/commit/d697ec59945fbb0995f11303f80029910e125f6e))
+* **deps:** bump github.com/klauspost/compress from 1.18.6 to 1.20.2 ([#32](https://github.com/bucketeer-io/code-refs/issues/32)) ([a8a74f4](https://github.com/bucketeer-io/code-refs/commit/a8a74f4f415e6453f084aa9a8997379d1dd80307))
+* **deps:** bump golang.org/x/net from 0.56.0 to 0.64.0 ([#34](https://github.com/bucketeer-io/code-refs/issues/34)) ([73704ef](https://github.com/bucketeer-io/code-refs/commit/73704effb859b8d1af4dc2d6eeb7c947d3829989))
+* **deps:** bump golang.org/x/text from 0.39.0 to 0.41.0 ([#35](https://github.com/bucketeer-io/code-refs/issues/35)) ([6d4f49e](https://github.com/bucketeer-io/code-refs/commit/6d4f49eec03a7864f0db04704da38d708798fda1))
+
 ## [0.0.6](https://github.com/bucketeer-io/code-refs/compare/v0.0.5...v0.0.6) (2026-11-13)
 
 
