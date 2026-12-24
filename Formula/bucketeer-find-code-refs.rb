@@ -5,21 +5,21 @@
 class BucketeerFindCodeRefs < Formula
   desc "Bucketeer Code References. This tool will find and send feature flag code references to Bucketeer's backend."
   homepage "https://bucketeer.io"
-  version "0.0.6"
+  version "0.0.7"
   license "Apache 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.6/code-refs_0.0.6_darwin_amd64.tar.gz"
-      sha256 "8af673edb860c3b58264eda78b24ffd91af4f9e658d7f86950cc3f0543737756"
+      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.7/code-refs_0.0.7_darwin_amd64.tar.gz"
+      sha256 "f8e8cf9c26dd336daf78ab6aeac5e8d11ea541d10588e7ee03dbd62b56ac8472"
 
       define_method(:install) do
         bin.install "bucketeer-find-code-refs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.6/code-refs_0.0.6_darwin_arm64.tar.gz"
-      sha256 "69672bac8cbfd84a7ffa2946d451374fb75d13863c0894c862b5cc0084f929c7"
+      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.7/code-refs_0.0.7_darwin_arm64.tar.gz"
+      sha256 "07fc28ba62617c0fdf8e16d0e76813b866757de3c067a1037604a344b02a4add"
 
       define_method(:install) do
         bin.install "bucketeer-find-code-refs"
@@ -29,15 +29,15 @@ class BucketeerFindCodeRefs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.6/code-refs_0.0.6_linux_amd64.tar.gz"
-      sha256 "be8600299ade74e60273ceb9f71e1344acd6d4da7355424478d2feb5b8eda1ab"
+      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.7/code-refs_0.0.7_linux_amd64.tar.gz"
+      sha256 "501a3a7c4fc0788f2594f154b1736979f4bae39b9839e21522417ed26cc32429"
       define_method(:install) do
         bin.install "bucketeer-find-code-refs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.6/code-refs_0.0.6_linux_arm64.tar.gz"
-      sha256 "16dcdacffc544652a07a4a89ad4bd711c6a6f38de31ee2cc627c877448c3f988"
+      url "https://github.com/bucketeer-io/code-refs/releases/download/v0.0.7/code-refs_0.0.7_linux_arm64.tar.gz"
+      sha256 "342c55d654c0defa1db772f2842599dae3bb46b2cea35ad819763f1716ca91f8"
       define_method(:install) do
         bin.install "bucketeer-find-code-refs"
       end
